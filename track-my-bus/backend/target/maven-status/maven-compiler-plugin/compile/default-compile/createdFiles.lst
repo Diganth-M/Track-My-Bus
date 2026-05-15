@@ -1,0 +1,5 @@
+com\trackmybus\TrackMyBusApplication.class
+com\trackmybus\controller\AuthController.class
+com\trackmybus\model\User.class
+com\trackmybus\config\SecurityConfig.class
+com\trackmybus\repository\UserRepository.class
